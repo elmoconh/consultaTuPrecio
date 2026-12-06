@@ -15,11 +15,13 @@ frontend/dist/
 frontend/.vite/
 frontend/.env
 frontend/.env.*
+installer/output/
 
 # Backend (Rust / Cargo)
 backend/target/
 backend/.env
 backend/.env.*
+respaldos/
 
 # Secrets and certificates
 certs/*.pem

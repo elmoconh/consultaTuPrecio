@@ -9,7 +9,8 @@ const activeTab = ref('lector')
 <template>
   <div class="app-container">
     <div class="header">
-      <h1>Gestor de Productos</h1>
+      <h1>Consulta de precios</h1>
+      <p>Escanea un producto o búscalo en el catálogo.</p>
     </div>
 
     <div class="tabs">
@@ -18,20 +19,20 @@ const activeTab = ref('lector')
         @click="activeTab = 'lector'"
         class="tab-btn"
       >
-        📱 Escáner
+        Escanear código
       </button>
       <button 
         :class="{ active: activeTab === 'catalogo' }" 
         @click="activeTab = 'catalogo'"
         class="tab-btn"
       >
-        📋 Catálogo
+        Buscar productos
       </button>
     </div>
 
     <div class="content">
-      <LeerCodigo v-show="activeTab === 'lector'" />
-      <Catalogo v-show="activeTab === 'catalogo'" />
+      <LeerCodigo v-if="activeTab === 'lector'" />
+      <Catalogo v-else />
     </div>
   </div>
 </template>
@@ -39,59 +40,70 @@ const activeTab = ref('lector')
 <style scoped>
 .app-container {
   width: 100%;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  background: var(--color-page);
 }
 
 .header {
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: #31473d;
   color: white;
   padding: 20px;
   text-align: center;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 2px 8px rgba(35, 51, 43, 0.12);
 }
 
 .header h1 {
   margin: 0;
   font-size: 32px;
   font-weight: bold;
+  color: white;
+}
+
+.header p {
+  margin: 8px 0 0;
+  font-size: 18px;
+  color: #e2e9e3;
 }
 
 .tabs {
   display: flex;
   justify-content: center;
   gap: 10px;
-  padding: 20px;
-  background-color: rgba(0, 0, 0, 0.5);
+  padding: 16px 20px 12px;
+  background-color: var(--color-page);
 }
 
 .tab-btn {
   padding: 12px 30px;
-  border: 2px solid white;
+  border: 1px solid var(--color-border);
   background-color: transparent;
-  color: black;
+  color: var(--color-text);
   font-size: 16px;
   font-weight: bold;
-  border-radius: 25px;
-  cursor: pointer;
-  transition: all 0.3s;
+  border-radius: 8px;
 }
 
 .tab-btn:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-  transform: translateY(-2px);
+  background-color: var(--color-surface);
 }
 
 .tab-btn.active {
-  background-color: white;
-  color: #667eea;
+  background-color: var(--color-surface);
+  color: var(--color-primary-hover);
+  border-color: var(--color-primary);
+}
+
+.tab-btn:focus-visible {
+  outline-offset: 2px;
 }
 
 .content {
   padding: 20px;
-  background-color: white;
-  margin: 20px;
-  border-radius: 10px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  background-color: var(--color-surface);
+  margin: 0 20px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(35, 51, 43, 0.06);
   min-height: 500px;
 }
 

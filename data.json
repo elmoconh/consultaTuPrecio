@@ -1,16 +1,36 @@
 [
   {
+    "id": "7800120171115",
     "codigo": "7800120171115",
     "nombre": "Vivo",
-    "descripcion": "Cereal ",
+    "descripcion": "Cereal",
     "precio": 1234.0,
-    "foto": "https://i5.walmartimages.cl/asr/2ca8b115-4c64-4874-aa8c-6b2ce4aab264.e4f541f776cddd89390393e5d6de596f.jpeg?null"
+    "etiquetas": []
   },
   {
+    "id": "7800057001486",
     "codigo": "7800057001486",
     "nombre": "Diclofenaco",
     "descripcion": "Remedio",
     "precio": 120000.0,
-    "foto": "https://www.laboratoriochile.cl/wp-content/uploads/2015/10/Diclofenaco_100MG_8C_HD.jpg"
+    "etiquetas": []
+  },
+  {
+    "id": "producto-1796523308262349000-0",
+    "codigo": null,
+    "nombre": "cecinas de pavo",
+    "descripcion": "precio 1/4",
+    "precio": 2200.0,
+    "etiquetas": []
+  },
+  {
+    "id": "7730969304552",
+    "codigo": "7730969304552",
+    "nombre": "Remedios",
+    "descripcion": "ahhshas",
+    "precio": 100.0,
+    "etiquetas": [
+      "Remedios"
+    ]
   }
 ]

@@ -1,6 +1,5 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-import fs from 'fs'
 import path from 'path'
 
 // https://vite.dev/config/
@@ -12,11 +11,8 @@ export default defineConfig({
     },
   },
   server: {
-    https: {
-      key: fs.readFileSync('../certs/key.pem'),
-      cert: fs.readFileSync('../certs/cert.pem'),
-    },
-    host: '0.0.0.0',
+    host: '127.0.0.1',
     port: 5173,
+    strictPort: true,
   },
 })
