@@ -32,5 +32,13 @@
     "etiquetas": [
       "Remedios"
     ]
+  },
+  {
+    "id": "producto-1796682476102117000-0",
+    "codigo": null,
+    "nombre": "jugos zuko",
+    "descripcion": "jugo en polvo",
+    "precio": 300.0,
+    "etiquetas": []
   }
 ]

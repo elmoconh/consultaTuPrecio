@@ -3,7 +3,7 @@ import LeerCodigo from './views/scanner/components/LeerCodigo.vue'
 import Catalogo from './views/catalogo/components/Catalogo.vue'
 import { ref } from 'vue'
 
-const activeTab = ref('lector')
+const activeTab = ref('catalogo')
 </script>
 
 <template>
@@ -15,18 +15,18 @@ const activeTab = ref('lector')
 
     <div class="tabs">
       <button 
-        :class="{ active: activeTab === 'lector' }" 
-        @click="activeTab = 'lector'"
-        class="tab-btn"
-      >
-        Escanear código
-      </button>
-      <button 
         :class="{ active: activeTab === 'catalogo' }" 
         @click="activeTab = 'catalogo'"
         class="tab-btn"
       >
         Buscar productos
+      </button>
+      <button 
+        :class="{ active: activeTab === 'lector' }" 
+        @click="activeTab = 'lector'"
+        class="tab-btn"
+      >
+        Escanear código
       </button>
     </div>
 
